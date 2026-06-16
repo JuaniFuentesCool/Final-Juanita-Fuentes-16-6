@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JF Entrenamiento Olimpico | Alto Rendimiento</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand text-uppercase fw-bold" href="index.html">JF Entrenamiento Olimpico</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="interior.html">El Camino Olímpico</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center text-center text-white">
+        <div class="container trigger-fade-in">
+            <h1 class="display-3 text-uppercase mb-3">Entrena como un Campeón</h1>
+            <p class="lead mb-4">Entrenamiento de Taekwondo de nivel olimpico para atletas enfocados en el alto rendimiento.</p>
+            <a href="#contacto" class="btn btn-outline-light btn-lg text-uppercase px-4 py-2">Iniciar Entrenamiento</a>
+        </div>
+    </section>
+
+  <!-- Carousel -->
+    <section class="bg-black py-1">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/Copia de 71930df5-f2d8-4c93-8591-d2d45202067c 2.JPG" class="d-block w-100 carousel-img" alt="Combate de Taekwondo Kyorugui competitivo">
+                    <div class="carousel-caption d-none d-md-block bg-dark-translucent">
+                        <h3>Velocidad y Precisión</h3>
+                        <p>Dominá el tatami con técnicas avanzadas de Kyorugui competitivo bajo el reglamento de la World Taekwondo.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Copia de 8eb7538a-0610-4329-8869-43654ac25d57.JPG" class="d-block w-100 carousel-img" alt="Atleta entrenando preparación física de alta intensidad">
+                    <div class="carousel-caption d-none d-md-block bg-dark-translucent">
+                        <h3>Preparación Física</h3>
+                        <p>Desarrollá la potencia, flexibilidad y resistencia requeridas para soportar el ritmo de la alta competencia.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Copia de a7cf4293-6296-4bf5-9604-ae0b77a82d91.JPG" class="d-block w-100 carousel-img" alt="Concentración mental de atletas antes del combate">
+                    <div class="carousel-caption d-none d-md-block bg-dark-translucent">
+                        <h3>Disciplina Mental</h3>
+                        <p>La mente de un guerrero se entrena. Concentración absoluta y control estratégico bajo presión extrema.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+
+ <!-- About Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="text-uppercase mb-3">La Realidad de la Alta Competencia</h2>
+                    <p>En JF Entrenamiento Olimpico, sabemos que el camino hacia el circuito de clasificación olímpica no permite atajos. Combinamos la ciencia del deporte con la táctica competitiva moderna para formar atletas integrales capaces de liderar los rankings mundiales.</p>
+                    <p>No se trata solo de patear, se trata de dominar el espacio, gestionar la fatiga y ejecutar con precisión quirúrgica en el último segundo del round.</p>
+    
+                    <button type="button" class="btn btn-dark text-uppercase mt-2" data-bs-toggle="modal" data-bs-target="#infoModal">
+                        Cómo puedo ser seleccionado?
+                    </button>
+                </div>
+                <div class="col-md-6">
+                    <img src="img/Copia de IMG_9008.jpg" alt="Equipamiento oficial de combate de Taekwondo" class="img-fluid rounded-custom shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Grid Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center text-uppercase mb-5">Pilares de Nuestro Programa</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-custom overflow-hidden">
+                        <div class="p-4 bg-dark text-white text-center">
+                            <h3 class="h5 text-uppercase mb-0">Táctica Avanzada</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Estudio analítico de las distancias, lectura instantánea del oponente y automatización de contrataques efectivos en fracciones de segundo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-custom overflow-hidden">
+                        <div class="p-4 bg-dark text-white text-center">
+                            <h3 class="h5 text-uppercase mb-0">Biomecánica</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Optimización del gesto técnico para maximizar la velocidad de impacto en los sistemas de pecheras y cascos electrónicos oficiales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-custom overflow-hidden">
+                        <div class="p-4 bg-dark text-white text-center">
+                            <h3 class="h5 text-uppercase mb-0">Gestión de Doble Vida</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">Herramientas metodológicas de planificación para balancear con éxito la exigencia académica profesional con los bloques de entrenamiento diario.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-custom">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title text-uppercase fw-bold" id="infoModalLabel">Criterios de Ingreso al Equipo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p>Para ingresar al equipo de competencia federado y proyectar el camino de ranking nacional e internacional, los deportistas deben cumplir con:</p>
+                    <ul class="ps-3">
+                        <li class="mb-2">Certificado médico de alta competencia vigente 2026.</li>
+                        <li class="mb-2">Disponibilidad para doble turno de entrenamiento en fases competitivas de acumulación.</li>
+                        <li class="mb-2">Asistencia obligatoria a los campus de entrenamiento nacionales organizados por la federación.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-secondary text-uppercase" data-bs-dismiss="modal">Entendido</button>
+                    <a href="interior.html" class="btn btn-dark text-uppercase">Ver Perfil Atleta</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+ <!-- Contact Form -->
+    <section id="contacto" class="py-5 bg-light">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="text-center text-uppercase mb-3">Aplicar al Proceso de Selección</h2>
+            <p class="text-center text-muted mb-4">Completá tus datos para coordinar una evaluación técnica e iniciar tu proceso de admisión al equipo.</p>
+            
+            <form action="https://api.web3forms.com/submit" method="POST" class="needs-validation g-3 p-4 bg-white rounded-custom shadow-sm" novalidate>
+
+                <input type="hidden" name="access_key" value="df50538f-b9c6-4f72-ba09-53aa7a95b49d">
+                
+                <div class="mb-3">
+                    <label for="validationName" class="form-label fw-bold text-uppercase small">Nombre Completo</label>
+                    <input type="text" class="form-control form-content" id="validationName" name="name" placeholder="Ingresa tu nombre" required>
+                    <div class="invalid-feedback">Por favor, ingresá tu nombre completo.</div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="validationEmail" class="form-label fw-bold text-uppercase small">Correo Electrónico</label>
+                    <input type="email" class="form-control form-content" id="validationEmail" name="email" placeholder="nombre@correo.com" required>
+                    <div class="invalid-feedback">Por favor, ingresá un correo electrónico válido.</div>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="validationMessage" class="form-label fw-bold text-uppercase small">Historial Deportivo o Consulta</label>
+                    <textarea class="form-control form-content" id="validationMessage" name="message" rows="4" placeholder="Contanos de vos!" required></textarea>
+                    <div class="invalid-feedback">Por favor, escribí un mensaje contandonos de vos.</div>
+                </div>
+                
+                <div class="d-grid mt-4">
+                    <button class="btn btn-dark btn-lg text-uppercase" type="submit">Enviar Solicitud</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+   <!-- Footer -->
+    <footer class="bg-dark text-white-50 py-5">
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h4 class="text-white text-uppercase fw-bold mb-3">JF Entrenamiento Olimpico</h4>
+                    <p class="mb-1">Centro de Desarrollo Olímpico de Alta Competencia.</p>
+                    <p class="mb-0">Contacto: <a href="mailto:hola@juanitafuentes.com" class="text-white text-decoration-none">hola@juanitafuentes.com</a></p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h4 class="text-white text-uppercase fw-bold mb-3">Seguinos</h4>
+                    <div class="mb-3">
+                        <a href="https://instagram.com" target="_blank" class="text-white-50 text-decoration-none me-3">Instagram</a>
+                        <a href="https://youtube.com" target="_blank" class="text-white-50 text-decoration-none">YouTube</a>
+                    </div>
+                    <p class="small mb-0">&copy; JF | Entrenamiento Olimpico. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+
+    <script>
+        (() => {
+          'use strict'
+          const forms = document.querySelectorAll('.needs-validation')
+          Array.from(forms).forEach(form => {
+            form.addEventListener('submit', event => {
+              if (!form.checkValidity()) {
+                event.preventDefault()
+                event.stopPropagation()
+              }
+              form.classList.add('was-validated')
+            }, false)
+          })
+        })()
+    </script>
+</body>
+</html>
